@@ -1,0 +1,25 @@
+# 데이터 (AI-Hub 원본, 재배포 금지)
+data/
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 추론 결과
+outputs/*.csv
+
+# 기타
+.DS_Store
+.env
+
+# 라벨 데이터·가중치
+*.json
+*.csv
+*.zip
+*.pt
+ckpt/
+checkpoints/
